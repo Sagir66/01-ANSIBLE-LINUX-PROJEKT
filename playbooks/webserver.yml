@@ -1,0 +1,6 @@
+---
+- name: Webserver vorbereiten
+  hosts: webservers
+  become: true
+  roles:
+    - nginx
